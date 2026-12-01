@@ -1,0 +1,2 @@
+index=soc_lab host=ubuntu source="/var/log/auth.log"
+| stats count by host, source
