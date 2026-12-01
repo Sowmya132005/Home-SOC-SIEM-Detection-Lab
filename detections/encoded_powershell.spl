@@ -1,0 +1,18 @@
+index=soc_lab "Microsoft-Windows-Sysmon/Operational" "EncodedCommand"
+| table _time host source _raw
+| sort -_time
+
+
+Detection: Encoded PowerShell Execution
+
+Objective:
+Identify Sysmon events containing the EncodedCommand indicator.
+
+Log source:
+Windows Sysmon Operational
+
+Validation:
+Tested in the home SOC lab using a harmless encoded PowerShell command that executes Get-Date.
+
+Investigation:
+Review the event timestamp, host, and raw event details.
