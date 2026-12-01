@@ -1,3 +1,4 @@
+.spl
 index=soc_lab "Microsoft-Windows-Sysmon/Operational" "EncodedCommand"
 | table _time host source _raw
 | sort -_time
